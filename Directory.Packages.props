@@ -13,7 +13,7 @@
     <PackageVersion Include="Microsoft.Extensions.Options" Version="11.0.0" />
     <PackageVersion Include="MinVer" Version="8.0.0" />
     <PackageVersion Include="SharpCompress" Version="0.50.12" />
-    <PackageVersion Include="System.ServiceModel.Syndication" Version="11.0.0" />
+    <PackageVersion Include="System.ServiceModel.Syndication" Version="11.0.1" />
     <PackageVersion Include="System.Text.Json" Version="11.0.0" />
   </ItemGroup>
   <!-- Test dependencies -->
